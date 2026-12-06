@@ -42,7 +42,20 @@ document.addEventListener("keydown", (e) => {
 document.addEventListener("keyup", (e) => {
 	keys[e.key] = false;
 });
+// Mobile Touch Controls
+document.addEventListener("touchstart", (e) => {
+    const touch = e.target.dataset.key;
+    if (touch) {
+        keys[touch] = true;
+    }
+});
 
+document.addEventListener("touchend", (e) => {
+    const touch = e.target.dataset.key;
+    if (touch) {
+        keys[touch] = false;
+    }
+});
 function drawLibrary() {
 	ctx.fillStyle = "#ead7b7";
 	ctx.fillRect(0, 0, 900, 500);
