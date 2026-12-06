@@ -34,7 +34,7 @@ To organize books, complete library tasks, and achieve a high score.
 
 🌐 Live Demo
 
-Paste your GitHub Pages website link here.
+https://samisomu07-prog.github.io/Library-manager-game-/
 
 👩‍💻 Developer
 
