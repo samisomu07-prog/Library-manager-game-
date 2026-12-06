@@ -7,15 +7,29 @@
 	<link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<div class="game-container">
-		<h1>📚 LIBRARY MANAGER</h1>
-		<p>Organize Books &amp; Help Visitors</p>
-		<canvas id="gameCanvas" width="900" height="500"></canvas>
-		<button id="startBtn">START GAME</button>
+	<body>
+    <div class="game-container">
+        <h1>📚 LIBRARY MANAGER</h1>
+        <p>Organize Books & Help Visitors</p>
+
         <canvas id="gameCanvas" width="900" height="500"></canvas>
-<button id="startBtn">START GAME</button>
-<button id="restartBtn">RESTART GAME</button>
-	</div>
+
+        <button id="startBtn">START GAME</button>
+        <button id="restartBtn">RESTART GAME</button>
+
+        <div class="mobile-controls">
+            <button data-key="ArrowUp">⬆️</button>
+            <div>
+                <button data-key="ArrowLeft">⬅️</button>
+                <button data-key="ArrowDown">⬇️</button>
+                <button data-key="ArrowRight">➡️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
 	<script src="script.js"></script>
 </body>
 </html>
